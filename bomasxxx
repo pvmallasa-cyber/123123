@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mensaje Especial</title>
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: black;
+        color: white;
+        font-family: Arial;
+        overflow: hidden;
+    }
+
+    h1 {
+        font-size: 40px;
+        animation: aparecer 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes aparecer {
+        from { opacity: 0; transform: scale(0.5); }
+        to { opacity: 1; transform: scale(1); }
+    }
+</style>
+</head>
+<body>
+
+<h1>🔥 OFERTA ESPECIAL 🔥</h1>
+
+</body>
+</html>
